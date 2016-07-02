@@ -19,9 +19,9 @@ A comment line must start with '#'.
 
 #####The required keywords are:
 
-######SRC_PATH
+######SRC_PATH (at least one)
 
-This keyword specifies were are the sources in the proyect, for now only one folder can contain the sources but there is an open [issue](https://github.com/Darthkpo/bob/issues/1) about having more than one source path.
+This keyword specifies were are the source files in the proyect, it can be used any number of times.
 
 ######MAIN_SRC
 
