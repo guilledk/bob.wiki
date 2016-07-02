@@ -45,7 +45,7 @@ This keyword specifies the compiled executable output path.
 
 This keyword points to the "vcvarsall.bat" file that comes with Microsoft's Visual C++ Compiler & Linker. Its not required but its recommended to have it set, without executing that file bob won't be able to compile or link anything!.
 
-Since 925842cf7e80ca4d9f05165dcf1f0c111f58dc6f if vcvarsall is not set, bob will try to find it using an environment variable that comes with Visual Studio, if it fails, it will print an error message but continue the execution.
+Since this [commit](https://github.com/Darthkpo/bob/commit/925842cf7e80ca4d9f05165dcf1f0c111f58dc6f) if vcvarsall is not set, bob will try to find it using an environment variable that comes with Visual Studio, if it fails, it will print an error message but continue the execution.
 
 ######AD_PARAM
 
