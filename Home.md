@@ -59,6 +59,10 @@ This keyword adds a library path, were .lib files are located it, can be used an
 
 This keyword adds a library , a .lib file, it can be used any number of times.
 
+######SUB_SYS
+
+This keyword specifies the subsytem the aplication is targeted to. For more info and a list of available subsystems see this [link](https://msdn.microsoft.com/en-us/library/fcc1zstk.aspx). 
+
 ###Change file
 
 This file shouldn't be modified by anyone other than bob. It's stores previous build source file names and hashes to compare and change for changes.
