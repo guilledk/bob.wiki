@@ -61,7 +61,19 @@ This keyword adds a library , a .lib file, it can be used any number of times.
 
 ######SUB_SYS
 
-This keyword specifies the subsytem the aplication is targeted to. For more info and a list of available subsystems see this [link](https://msdn.microsoft.com/en-us/library/fcc1zstk.aspx). 
+This keyword specifies the subsytem the aplication is targeted to. For more info and a list of available subsystems see this [link](https://msdn.microsoft.com/en-us/library/fcc1zstk.aspx).
+
+######TARGET_ARCH
+
+This keyword specifies the target architecture for the compiler, the valid architectures are:
+
+* x86 (default)
+* x64
+* arm
+* x86_arm
+* x64_arm
+* x86_amd64
+* amd64_x86
 
 ###Change file
 
