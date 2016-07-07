@@ -12,10 +12,10 @@ Bob is simple:
 
 #Files
 ###Build config file
-This file describes the build. Keywords and their corresponding variables are separated with '|'.
+This file describes the build. Keywords and their corresponding variables are separated with '='.
 A comment line must start with '#'.
 
-{keyword}|{value}
+{keyword}={value}
 
 #####The required keywords are:
 
